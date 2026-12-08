@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 3: HTML5 Forms & Built-in Validation</title>
+</head>
+<body>
+
+  <h2>Student Registration Form (D3 Deliverable)</h2>
+
+  <form action="/submit-registration" method="POST">
+    
+    <!-- 1. Text Input with Placeholder & Required Validation -->
+    <div>
+      <label for="fullname">Full Name:</label><br>
+      <input type="text" id="fullname" name="fullname" placeholder="John Doe" required minlength="3" maxlength="50">
+    </div>
+    <br>
+
+    <!-- 2. Email Input with Built-in HTML5 Pattern Validation -->
+    <div>
+      <label for="email">Email Address:</label><br>
+      <input type="email" id="email" name="email" placeholder="john@example.com" required>
+    </div>
+    <br>
+
+    <!-- 3. Password Input -->
+    <div>
+      <label for="password">Password (min 8 chars):</label><br>
+      <input type="password" id="password" name="password" required minlength="8">
+    </div>
+    <br>
+
+    <!-- 4. Number Input with Min/Max Constraints -->
+    <div>
+      <label for="age">Age (18 - 65):</label><br>
+      <input type="number" id="age" name="age" min="18" max="65" required>
+    </div>
+    <br>
+
+    <!-- 5. Date Input -->
+    <div>
+      <label for="dob">Date of Birth:</label><br>
+      <input type="date" id="dob" name="dob" required>
+    </div>
+    <br>
+
+    <!-- 6. Select Dropdown -->
+    <div>
+      <label for="track">Select Learning Track:</label><br>
+      <select id="track" name="track" required>
+        <option value="">-- Please Choose --</option>
+        <option value="frontend">Frontend Development</option>
+        <option value="backend">Backend Node.js & DB</option>
+        <option value="fullstack-ai">Full Stack + AI Engineering</option>
+      </select>
+    </div>
+    <br>
+
+    <!-- 7. Radio Buttons for Single Selection -->
+    <div>
+      <label>Preferred Learning Mode:</label><br>
+      <input type="radio" id="online" name="mode" value="online" checked>
+      <label for="online">Online</label>
+      <input type="radio" id="in-person" name="mode" value="in-person">
+      <label for="in-person">In-Person</label>
+    </div>
+    <br>
+
+    <!-- 8. Checkboxes for Multiple Selection -->
+    <div>
+      <label>Prerequisite Skills Completed:</label><br>
+      <input type="checkbox" id="skill-html" name="skills" value="html">
+      <label for="skill-html">HTML Basics</label>
+      <input type="checkbox" id="skill-git" name="skills" value="git">
+      <label for="skill-git">Git / Version Control</label>
+    </div>
+    <br>
+
+    <!-- 9. Range Slider Input -->
+    <div>
+      <label for="experience">Self-Assessed Experience Level (1 to 10):</label><br>
+      <input type="range" id="experience" name="experience" min="1" max="10" value="5">
+    </div>
+    <br>
+
+    <!-- 10. Color Input -->
+    <div>
+      <label for="theme">Choose Preferred Dashboard Accent Color:</label><br>
+      <input type="color" id="theme" name="theme" value="#3b82f6">
+    </div>
+    <br>
+
+    <!-- 11. File Upload Input -->
+    <div>
+      <label for="resume">Upload Resume (PDF/DOCX):</label><br>
+      <input type="file" id="resume" name="resume" accept=".pdf, .docx">
+    </div>
+    <br>
+
+    <!-- 12. Textarea Multi-line Input -->
+    <div>
+      <label for="bio">Short Bio / Motivation Statement:</label><br>
+      <textarea id="bio" name="bio" rows="4" cols="40" placeholder="Tell us about your learning goals..."></textarea>
+    </div>
+    <br>
+
+    <!-- Form Submit and Reset Buttons -->
+    <button type="submit">Submit Registration</button>
+    <button type="reset">Reset Form</button>
+
+  </form>
+
+</body>
+</html>

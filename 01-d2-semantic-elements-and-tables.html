@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 2: Semantic HTML & Tables Demo</title>
+</head>
+<body>
+
+  <!-- Semantic Header & Navigation -->
+  <header>
+    <h1>Tech Academy Directory</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content Area -->
+  <main>
+    <!-- Section 1: Semantic Article & Image with Alt Text -->
+    
+     <section id="about">
+      <article>
+        <h2>Frontend Development Overview</h2>
+        <p>Learn semantic web design, responsive layouts, and accessibility basics.</p>
+        <img src="https://via.placeholder.com/300x150" alt="Frontend Development Diagram" width="300" height="150">
+      </article>
+    </section>
+   
+    <!-- Section 2: Definition List -->
+    <section id="courses">
+      <h2>Key Terminology</h2>
+      <dl>
+        <dt>Semantic HTML</dt>
+        <dd>Using elements that convey structural meaning to both browsers and developers.</dd>
+        <dt>Accessibility (a11y)</dt>
+        <dd>Designing web content so people with disabilities can perceive and navigate it.</dd>
+      </dl>
+   
+
+
+    <!-- Section 3: Complex Table with colspan and rowspan -->
+    <section id="schedule">
+      <h2>Weekly Class Schedule</h2>
+      <table border="1" cellpadding="8" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Day</th>
+            <th>Time Slot</th>
+            <th>Topic</th>
+            <th>Room</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td rowspan="2">Monday</td>
+            <td>09:00 AM - 11:00 AM</td>
+            <td>Semantic HTML Tags</td>
+            <td>Lab A</td>
+          </tr>
+          <tr>
+            <td>11:15 AM - 01:00 PM</td>
+            <td>HTML Tables & Lists</td>
+            <td>Lab A</td>
+          </tr>
+          <tr>
+            <td>Tuesday</td>
+            <td colspan="2">Full-Day Workshop: Web Accessibility & ARIA</td>
+            <td>Auditorium</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    
+  </main>
+
+  <!-- Semantic Footer -->
+  <footer>
+    <p>&copy; 2026 Tech Academy. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
